@@ -119,6 +119,7 @@ A collection of articles on **Large Weather Models (LWMs)**, to make it easier t
 | CRA5             | Shanghai AI Lab        | 2024.05        | -              | [[paper]](https://arxiv.org/abs/2405.03376) [[github]](https://github.com/taohan10200/CRA5)| 
 | WEATHER-5K       | Beijing PRESKY Technology        | 2024.08        | -              | [[paper]](https://www.arxiv.org/pdf/2408.06400)  |
 | Extreme Weather Bench       | Brightband         | 2025.01        | -              | [[blog]](https://www.brightband.com/blog/extreme-weather-bench/)[[github]](https://github.com/brightbandtech/ExtremeWeatherBench)  |
+| OroFlow-ERA5-HRRR-3km       | Community          | 2026.12        | -              | [[huggingface]](https://huggingface.co/datasets/Divi19/oroflow-era5-hrrr-3km) [[github]](https://github.com/Divi19/Oro_Flow)  |
 
 
 
@@ -193,6 +194,7 @@ A collection of articles on **Large Weather Models (LWMs)**, to make it easier t
 - [NVIDIA Earth2Mip](https://github.com/NVIDIA/earth2mip): Earth-2 Model Intercomparison Project (MIP) is a python framework that enables climate researchers and scientists to inter-compare AI models for weather and climate.
 - [AI Models for All](https://github.com/darothen/ai-models-for-all): Run AI NWP forecasts hassle-free, serverless in the cloud!
 - [OpenEarthLab](https://github.com/OpenEarthLab): OpenEarthLab, aiming at developing cutting-edge Spatiaotemporal Generation algorithms and promoting the development of Earth Science.
+- [OroFlow-3km](https://github.com/Divi19/Oro_Flow): Lightweight (73.3M) pure-PyTorch terrain-aware Residual Rectified Flow for 25 km ERA5 to 3 km HRRR weather downscaling, with open weights ([Hugging Face](https://huggingface.co/Divi19/oroflow-3km)) and a live ZeroGPU demo ([Space](https://huggingface.co/spaces/Divi19/OroFlow-3km)).
 
 ## 🌟 Star History
 
